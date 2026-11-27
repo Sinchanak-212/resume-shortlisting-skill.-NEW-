@@ -20,8 +20,8 @@ Runs a local multi-stage resume screening pipeline on a folder of PDF resumes ag
   python scripts/main.py --resumes_dir "/path/to/resumes" --jd_text_file "/path/to/jd.txt" --output_dir "./shortlist_reports"
 - Passing raw Job Description text:
   python scripts/main.py --resumes_dir "/path/to/resumes" --jd_text "Backend Engineer: Python, FastAPI, PostgreSQL, Docker. Min CGPA 7.0. Slots: 3" --output_dir "./shortlist_reports"
-- Using a built-in preset role (backend_developer, ml_engineer, frontend_developer, data_analyst, fullstack_developer):
-  python scripts/main.py --resumes_dir "/path/to/resumes" --role_type backend_developer --slots 5 --output_dir "./shortlist_reports"
+- Using a built-in preset role (frontend, backend, fullstack, database, api_integration):
+  python scripts/main.py --resumes_dir "/path/to/resumes" --role_type backend --slots 5 --output_dir "./shortlist_reports"
 
 ## Outputs & Presentation Rules
 Generates <role>_report.md, <role>_report.json, <role>_report.csv, and <role>_parse_quality_report.csv in --output_dir.
